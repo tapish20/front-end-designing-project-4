@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+*
+{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+.container
+{
+	height: auto;
+	width: 100%;
+	background-color: #252525;
+}
+.head
+{
+	height: 89px;
+	width: 100%;
+}
+.headleft img
+{
+	padding-top: 29px;
+	padding-left: 30px;
+}
+.headleft ul
+{
+	float:right;
+	margin-right: 25px;
+	padding-right: 30px;
+	font-size: 20px;
+	margin-bottom: 20px;
+	text-decoration: none;
+}
+.headleft a
+{
+	text-decoration: none;
+	float: left;
+	margin-top:25px;
+	padding: 7px;
+	font-family: 'Poppins', sans-serif;
+	margin-left: 10px;
+	font-size: 18px;
+	color: white;
+}
+.headleft a:hover
+{
+	color: #f75529;
+	transition-duration: 0.5s;
+}
+.services
+{
+	background-image: url(../images/services-bg.png);
+	background-attachment: fixed;
+	height: 600px;
+	width: 100%;
+	background-size: cover;
+}
+.services h1
+{
+	text-align: center;
+	font-family: verdana;
+	font-size: 35px;
+	color: white;
+	padding-top: 90px;
+}
+.services p
+{
+	text-align: center;
+	font-size: 20px;
+	font-family: sans-serif;
+	color: white;
+}
+.coffee6
+{
+	background-color: #f75529;
+	width: 25%;
+	margin-left: 200px;
+	margin-top: 50px;
+	height: 270px;
+}
+.coffee6 img
+{
+	padding-left: 150px;
+	padding-top: 50px;
+}
+.coffee6 h5
+{
+	text-align: center;
+	padding-bottom: 30px;
+	padding-top: 25px;
+	color: white;
+	font-size: 20px;
+	font-family: sans-serif;
+}
+.coffee6 p
+{
+	color: white;
+	font-size: 15px;
+	text-align: center;
+}
+.coffee7
+{
+	background-color: #f75529;
+	width: 25%;
+	margin-left: 30px;
+	margin-top: 50px;
+	height: 270px;
+}
+.coffee7 img
+{
+	padding-left: 150px;
+	padding-top: 15px;
+}
+.coffee7 h5
+{
+	text-align: center;
+	padding-bottom: 30px;
+	padding-top: 25px;
+	color: white;
+	font-size: 20px;
+	font-family: sans-serif;
+}
+.coffee7 p
+{
+	color: white;
+	font-size: 15px;
+	text-align: center;
+}
+.coffee8
+{
+	background-color: #f75529;
+	width: 25%;
+	margin-top: 50px;
+	height: 270px;
+	margin-left: 30px;
+}
+.coffee8 img
+{
+	padding-left: 140px;
+	padding-top: 10px;
+}
+.coffee8 h5
+{
+	text-align: center;
+	padding-bottom: 30px;
+	padding-top: 25px;
+	color: white;
+	font-size: 20px;
+	font-family: sans-serif;
+}
+.coffee8 p
+{
+	color: white;
+	font-size: 15px;
+	text-align: center;
+}
+.coffee6,.coffee7,.coffee8
+{
+	float: left;
+}

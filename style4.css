@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+*
+{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+.container
+{
+	height: auto;
+	width: 100%;
+	background-color: #252525;
+}
+.head
+{
+	height: 89px;
+	width: 100%;
+}
+.headleft img
+{
+	padding-top: 29px;
+	padding-left: 30px;
+}
+.headleft ul
+{
+	float:right;
+	margin-right: 25px;
+	padding-right: 30px;
+	font-size: 20px;
+	margin-bottom: 20px;
+	text-decoration: none;
+}
+.headleft a
+{
+	text-decoration: none;
+	float: left;
+	margin-top:25px;
+	padding: 7px;
+	font-family: 'Poppins', sans-serif;
+	margin-left: 10px;
+	font-size: 18px;
+	color: white;
+}
+.headleft a:hover
+{
+	color: #f75529;
+	transition-duration: 0.5s;
+}
+.form2
+{
+	background-image: url(../images/img-9.png);
+	height: 600px;
+	width: 50%;
+	background-size: cover;
+}
+.form2 input
+{
+	width: 600px;
+	margin-left: 50px;
+	height: 70px;
+	border-radius: 35px;
+	margin-top: 20px;
+	padding-left: 25px;
+	font-family: sans-serif;
+	font-size: 20px;
+}
+.submit
+{
+	background-color: #d33a11;
+	color: white;
+	text-decoration: none;
+	text-align: center;
+	padding: 20px 70px;
+	margin-left: 35%;
+	font-size: 20px;
+	border-radius: 30px;
+}
+.submit:hover
+{
+	background-color: white;
+	color: black;
+	transition-duration: 0.5s;
+}
+.form2,.map
+{
+	float: left;
+}
+.map iframe
+{
+	width: 250%;
+	height: 600px;
+}

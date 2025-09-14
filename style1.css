@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+*
+{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+.container
+{
+	height: auto;
+	width: 100%;
+	background-color: #252525;
+}
+.head
+{
+	height: 89px;
+	width: 100%;
+}
+.headleft img
+{
+	padding-top: 29px;
+	padding-left: 30px;
+}
+.headleft ul
+{
+	float:right;
+	margin-right: 25px;
+	padding-right: 30px;
+	font-size: 20px;
+	margin-bottom: 20px;
+	text-decoration: none;
+}
+.headleft a
+{
+	text-decoration: none;
+	float: left;
+	margin-top:25px;
+	padding: 7px;
+	font-family: 'Poppins', sans-serif;
+	margin-left: 10px;
+	font-size: 18px;
+	color: white;
+}
+.headleft a:hover
+{
+	color: #f75529;
+	transition-duration: 0.5s;
+}
+.whitebody
+{
+	background-color: white;
+	width: 1150px;
+}
+
+.bodyleft h1
+{
+	color: #f75529;
+	font-family: verdana;
+	padding-top: 230px;
+	padding-left: 200px;
+	font-size: 35px;
+}
+.bodyleft p
+{
+	padding-left: 200px;
+	font-size: 18px;
+	text-align: left;
+	color: #4c4c4b;
+	font-family: sans-serif;
+}
+.bodyleft,.bodyryt
+{
+	float: left;
+	width: 50%;
+}
+.bodyryt img
+{
+	height: 530px;
+	width: 93%;
+	margin-top: 90px;
+	margin-left: 200px;
+}
+.bodyleft h4
+{
+	background-color: #252525;
+	color: white;
+	width: 28%;
+	text-align: center;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	margin-top: 20px;
+	margin-left: 200px;
+	font-family: sans-serif;
+}
+.bodyleft h4:hover
+{
+	background-color: #f76d37;
+	transition-duration: 0.5s;
+}
+.bodyleft a
+{
+	text-decoration: none;
+}
